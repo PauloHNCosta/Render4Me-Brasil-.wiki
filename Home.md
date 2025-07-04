@@ -50,4 +50,5 @@ Copie o comando gerado e cole-o no seu terminal (CMD, PowerShell, Bash, etc.) pa
 Contribuição e Suporte:
 Este addon é gratuito e foi desenvolvido para a comunidade Blender no Brasil e no mundo. Se você achou útil, sinta-se à vontade para usá-lo e compartilhá-lo!
 
-Um agradecimento especial a Claus, Mude, MK e DJ por sua inspiração e apoio.
+Um agradecimento especial a Claus, Mude, MK e DJ por sua inspiração e apoio. 
+I ao Gemini da Google
