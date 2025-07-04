@@ -1,14 +1,11 @@
-Welcome to the Render4Me-Brasil- wiki!
 Render4Me ! Brasil ! - Gerador de Comandos CLI para Blender
 Este é um addon para Blender 4.0+ que simplifica o processo de gerar comandos de linha (CLI) para renderização de imagens e vídeos. Com uma interface intuitiva diretamente na Sidebar da Viewport 3D do Blender, o Render4Me ! Brasil ! automatiza a criação de comandos complexos, permitindo que você renderize seus projetos em segundo plano, sem a necessidade de abrir a interface gráfica do Blender.
-
-
 
 
 Funcionalidades Principais:
 Geração de Comandos Simplificada: Crie comandos de renderização para o Blender com facilidade, sem precisar memorizar os parâmetros da linha de comando.
 
-Seleção de Caminhos Inteligente: Preenchimento automático do caminho do executável do Blender e do arquivo .blend atual, com a opção de selecionar manually via navegador de arquivos.
+Seleção de Caminhos Inteligente: Preenchimento automático do caminho do executável do Blender e do arquivo .blend atual, com a opção de selecionar manualmente via navegador de arquivos.
 
 Caminho de Saída Personalizável: Escolha a pasta onde seus renders serão salvos, ou deixe em branco para usar a pasta do arquivo .blend.
 
@@ -52,3 +49,5 @@ Copie o comando gerado e cole-o no seu terminal (CMD, PowerShell, Bash, etc.) pa
 
 Contribuição e Suporte:
 Este addon é gratuito e foi desenvolvido para a comunidade Blender no Brasil e no mundo. Se você achou útil, sinta-se à vontade para usá-lo e compartilhá-lo!
+
+Um agradecimento especial a Claus, Mude, MK e DJ por sua inspiração e apoio.
